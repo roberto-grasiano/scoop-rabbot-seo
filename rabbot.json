@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/roberto-grasiano/rabbot-seo/releases/download/v0.1.0/rabbot-seo_0.1.0_windows_amd64.zip",
+            "bin": [
+                "rabbot.exe"
+            ],
+            "hash": "6a33e1d1dd3b429c70633611ec44989fc1cebc7cfed5e17635804c30d2b0dc14"
+        },
+        "arm64": {
+            "url": "https://github.com/roberto-grasiano/rabbot-seo/releases/download/v0.1.0/rabbot-seo_0.1.0_windows_arm64.zip",
+            "bin": [
+                "rabbot.exe"
+            ],
+            "hash": "a6c383bc5359755189ba76a3e8a72c84d2263bf9484e8e085a498f0881012ea3"
+        }
+    },
+    "homepage": "https://github.com/roberto-grasiano/rabbot-seo",
+    "license": "AGPL-3.0",
+    "description": "Real-time SEO monitoring gateway — a single static Go binary."
+}
